@@ -19,8 +19,8 @@ const courses = {
  '智能文明':['期末 50%（开卷）· 第 16 周随堂考 · 手机规则待确认',Array.from({length:8},(_,i)=>'第 '+(i+1)+' 章').join('、')]
 };
 const projectList = [
- ['internet1','Internet','城市美食探索网站','2026-12-14','2026-12-20','暂定，具体时刻待确认','2026-12-15','2026-12-19','确认要求与 Git/Gitee、Next.js 与数据库、餐厅 CRUD、筛选与统计、测试与文档、提交'],
- ['internet2','Internet','专辑探索与深度聆听 Skill','2026-12-14','','期末开考前，日期待确认','2026-12-15','2026-12-19','确认方向与仓库、Skill 框架、口味画像与推荐流程、校验脚本、测试与文档、提交'],
+ ['internet1','Internet','食迹：上海味觉护照','2026-12-14','2026-12-20','暂定，具体时刻待确认','2026-12-15','2026-12-19','确认要求与 Git/Gitee、Next.js 与 Prisma、餐厅和菜品 CRUD、高德发现与随机推荐、护照与年度报告、测试文档与提交'],
+ ['internet2','Internet','专辑探路者 Skill','2026-12-14','','期末开考前，日期待确认','2026-12-15','2026-12-19','确认方向与仓库、Skill 结构与 MusicBrainz、单种子推荐、多种子与听众行为及语义排序、测试文档与教师说明、提交'],
  ['management','项目管理','课程项目汇报','2026-12-24','2026-12-30','暂定早八','2026-12-25','2026-12-29','等待素材、制作PPT、PPT确认、制作视频、检查排练、汇报'],
  ['cpp','C++','算法项目','','','具体日期待确认','','','项目代码、材料初稿、材料检查']
 ];
@@ -29,75 +29,88 @@ const previousInternetProjects = {
  internet2:{title:'应用开发作业二',phases:'选择方向、搭建框架、实现功能、测试与文档、提交'}
 };
 const internetSchedule = [
- {date:'2026-11-28',label:'11月28日',time:'20分钟',work1:'查看要求',work2:'暂不开发',progress:'明确提交物'},
- {date:'2026-12-01',label:'12月1日',time:'30分钟',work1:'—',work2:'确定专辑 Skill 方向',progress:'作业2需求确定'},
- {date:'2026-12-02',label:'12月2日',time:'约3小时',work1:'Git、Gitee、仓库和环境',work2:'Git、Gitee、仓库和 Skill 设计',progress:'两个仓库建立'},
- {date:'2026-12-05',label:'12月5日',time:'3～4小时',work1:'搭建网站、数据库和页面框架',work2:'—',progress:'作业1达到40%'},
- {date:'2026-12-06',label:'12月6日',time:'约1小时',work1:'—',work2:'搭建 Skill 目录',progress:'作业2达到30%'},
- {date:'2026-12-09',label:'12月9日',time:'约1小时',work1:'完成餐厅核心 CRUD',work2:'—',progress:'作业1达到65%'},
- {date:'2026-12-11',label:'12月11日',time:'约1小时',work1:'—',work2:'完成 Skill 核心流程和口味分析',progress:'作业2达到60%'},
- {date:'2026-12-12',label:'12月12日',time:'约2小时',work1:'筛选、统计、测试和基础文档',work2:'—',progress:'作业1达到90%'},
- {date:'2026-12-13',label:'12月13日',time:'约1小时',work1:'—',work2:'校验脚本、测试和文档',progress:'作业2达到85%'},
- {date:'2026-12-14',label:'12月14日',time:'2～3小时',work1:'完善并形成可提交版本',work2:'完善并形成可提交版本',progress:'两个项目100%'},
+ {date:'2026-11-28',label:'11月28日',time:'20分钟',work1:'核对网站与提交要求',work2:'暂不开发',progress:'明确共同提交物'},
+ {date:'2026-12-01',label:'12月1日',time:'30分钟',work1:'—',work2:'确定专辑探路者的功能与数据源',progress:'作业2需求确定'},
+ {date:'2026-12-02',label:'12月2日',time:'约3小时',work1:'Git/Gitee、仓库、Node 环境与需求 README',work2:'Git/Gitee、仓库、Python 环境与需求 README',progress:'两个仓库完成首次真实提交'},
+ {date:'2026-12-05',label:'12月5日',time:'3～4小时',work1:'Next.js、Prisma、SQLite、页面骨架与演示数据',work2:'—',progress:'作业1达到40%'},
+ {date:'2026-12-06',label:'12月6日',time:'约1小时',work1:'—',work2:'建立 Skill 结构并完成 MusicBrainz 搜索',progress:'作业2达到30%'},
+ {date:'2026-12-09',label:'12月9日',time:'约1小时',work1:'完成餐厅/菜品 CRUD 与探店字段',work2:'—',progress:'作业1达到65%'},
+ {date:'2026-12-11',label:'12月11日',time:'约1小时',work1:'—',work2:'完成单种子检索、去重、评分与解释',progress:'作业2达到60%'},
+ {date:'2026-12-12',label:'12月12日',time:'约2小时',work1:'高德/离线发现、随机推荐、护照与年度报告',work2:'—',progress:'作业1达到90%'},
+ {date:'2026-12-13',label:'12月13日',time:'约1小时',work1:'—',work2:'多种子、听众行为、语义排序、约束与测试',progress:'作业2达到85%'},
+ {date:'2026-12-14',label:'12月14日',time:'2～3小时',work1:'密钥检查、响应式验收、测试与提交文档',work2:'自然语言验收、降级测试与教师运行说明',progress:'两个项目100%'},
  {start:'2026-12-15',end:'2026-12-19',label:'12月15—19日',time:'按需',work1:'只修复问题',work2:'只修复问题',progress:'共同缓冲'},
- {date:'2026-12-20',label:'12月20日',time:'20～30分钟',work1:'检查链接和云盘',work2:'检查链接和云盘',progress:'确认提交'}
+ {date:'2026-12-20',label:'12月20日',time:'20～30分钟',work1:'检查 Gitee 链接、Git 历史和云盘',work2:'检查 Gitee 链接、Git 历史和云盘',progress:'确认最终提交'}
 ];
 function internetScheduleFor(day){return internetSchedule.find(item=>item.date===day||(item.start&&day>=item.start&&day<=item.end))}
 const internetTaskPlan = {
  '2026-11-28-internet1':{
   minutes:20,
-  title:'确认城市美食探索网站要求',
-  detail:'核对动态网站、数据库、README、AI_USAGE 和真实 Git 历史要求。今天只确认范围，不写代码。'
+  title:'确认“食迹：上海味觉护照”与两份作业的提交要求',
+  detail:'核对动态网站、数据库、README、AI_USAGE、真实 Git 历史和云盘提交方式；作业1确定发现—收藏—到访—回顾的范围，今天不写代码。'
  },
  '2026-12-01-internet2':{
   minutes:30,
-  title:'确定专辑探索与深度聆听 Skill 方向',
-  detail:'确认以完整专辑为推荐单位，采用延续型、桥梁型、探索型三层推荐；今天只定范围。'
+  title:'确定“专辑探路者 Skill”的功能、数据源与边界',
+  detail:'确认以完整专辑为单位，使用 MusicBrainz 核验、ListenBrainz 匿名听众行为和本地语义排序；明确不播放音乐、不登录账号、不保存私人听歌历史。'
  },
  '2026-12-02':{
   minutes:180,
-  title:'学习网络、Git 与 HTTP；建立两份作业的 Git/Gitee 仓库（约 3 小时）',
-  detail:'从零配置 Git 身份，分别创建 city-food-explorer 与 album-discovery-skill 仓库，加入需求分析 README，完成首次真实提交和推送；同时确认两份作业的运行环境。'
+  title:'学习网络、Git 与 HTTP；建立两份作业仓库与运行环境（约 3 小时）',
+  detail:'配置 Git 身份，分别建立 city-food-explorer 与 album-pathfinder 仓库；只提交需求 README、.gitignore 和最小项目骨架，推送首次真实提交。确认 Node/pnpm、Python 与教师运行方式，不提前提交最终成品。'
  },
  '2026-12-05':{
   minutes:210,
-  title:'学习 Web 基础；搭建城市美食探索网站框架与数据库（约 3—4 小时）',
-  detail:'初始化 Next.js、TypeScript、Prisma 与 SQLite，建立 Restaurant、Dish 模型并完成迁移，让餐厅列表能读取测试数据。按功能小步提交 Git。'
+  title:'搭建“食迹”网站、数据库和主要页面骨架（约 3—4 小时）',
+  detail:'初始化 Next.js、React、TypeScript、Prisma 与 SQLite；建立 Restaurant、Dish 模型、迁移和演示数据；完成首页、发现、收藏、护照、年度报告的导航与页面骨架。按“项目初始化—数据库—页面骨架”分三次提交。'
  },
  '2026-12-06-internet2':{
   minutes:60,
-  title:'搭建 album-discovery-guide Skill 框架',
-  detail:'创建 SKILL.md、agents、scripts、references、assets 与测试目录，写明触发条件、输入、三层推荐输出和第一版边界。'
+  title:'搭建 album-pathfinder Skill 并实现真实专辑搜索',
+  detail:'创建 SKILL.md、agents、scripts、references 与 tests；编写 MusicBrainz 客户端和 search_albums.py，能够按关键词、年代检索真实 Album release group，并记录接口限速与错误处理。'
  },
  '2026-12-09-internet1':{
   minutes:60,
-  title:'实现餐厅核心增删改查',
-  detail:'完成新增、编辑、删除和详情页，加入基础表单校验；完成一个独立功能就提交一次 Git。'
+  title:'实现餐厅、菜品和探店记录的核心 CRUD',
+  detail:'完成餐厅新增、详情、编辑、删除与菜品关联；加入想去/去过、到访日期、个人评分、短评、消费和同行人字段及表单校验。至少按“餐厅 CRUD”和“菜品/探店字段”分开提交。'
  },
  '2026-12-11-internet2':{
   minutes:60,
-  title:'实现专辑口味画像与推荐流程',
-  detail:'编写推荐规则与 taste dimensions，实现 analyze_profile.py 基础版，能从示例输入生成结构化口味画像。'
+  title:'实现单种子专辑推荐、去重与可解释评分',
+  detail:'完成 recommend_albums.py：核实种子专辑，按社区标签召回候选，用 release-group MBID 去重，过滤现场/精选/原声等类型，并输出保守、平衡、冒险三档路线与来源链接。'
  },
  '2026-12-12':{
   minutes:120,
-  title:'城市美食探索网站：筛选、统计、测试与基础文档',
-  detail:'完成菜品管理、餐厅搜索、菜系/区域/价格/状态筛选和菜系统计；测试数据持久化并补 README 初稿，同时梳理讲义第 3—4 章重点。'
+  title:'完成“食迹”的发现、随机决策、护照与年度报告',
+  detail:'接入服务端高德餐饮 POI 搜索并准备16区离线数据；完成区域/菜系/预算筛选、“今天吃什么”、一键收藏、区域与菜系印章、年度探店数/消费/评分/月份统计及响应式布局。分别提交发现功能和统计功能。'
  },
  '2026-12-13-internet2':{
   minutes:60,
-  title:'校验专辑推荐并补充测试文档',
-  detail:'实现 validate_recommendations.py，检查重复、排除条件、层级比例和多样性；加入正确与错误案例并补 README 初稿。'
+  title:'完成专辑探路者的混合推荐与自动测试',
+  detail:'实现多种子、年代/艺人/标签排除、主流/冷门模式；接入 ListenBrainz 匿名共同收听召回，加入 TF-IDF 语义相似和证据置信度；补约束、排序和降级测试。'
  },
  '2026-12-14':{
   minutes:150,
-  title:'两份作业形成可提交初版：运行测试、README、AI_USAGE 与 Git 检查',
-  detail:'完整运行城市美食探索网站和专辑探索 Skill，修复明显问题；检查 README、AI_USAGE、.gitignore、真实提交历史与 Gitee 最新推送。12 月 15—19 日只作故障缓冲。'
+  title:'两份作业形成可提交版本：验收、文档、安全与 Git 检查',
+  detail:'作业1验证高德/离线切换、随机推荐、CRUD、印章、年度报告、移动端和 lint/build，确认不提交真实 Key；作业2试跑自然语言、命令行、听众行为失败降级、8项测试和教师运行说明。补 README、AI_USAGE，检查 .gitignore、真实分步提交和 Gitee 推送。'
  },
  '2026-12-20':{
   title:'核查两份 Internet 作业提交状态并制作开卷目录',
-  detail:'用未登录窗口检查两个公开 Gitee 仓库，核对 README、AI_USAGE 与提交历史；确认课程云盘中的两个仓库链接文件可打开。其余时间补齐智能文明八章并制作开卷目录。'
+  detail:'用未登录窗口检查两个公开 Gitee 仓库，核对 README、AI_USAGE、教师运行步骤和完整提交历史；确认课程云盘中的两个仓库链接文件可打开。其余时间补齐智能文明八章并制作开卷目录。'
  }
+};
+const previousInternetTaskTitles = {
+ '2026-11-28-internet1':'确认城市美食探索网站要求',
+ '2026-12-01-internet2':'确定专辑探索与深度聆听 Skill 方向',
+ '2026-12-02':'学习网络、Git 与 HTTP；建立两份作业的 Git/Gitee 仓库（约 3 小时）',
+ '2026-12-05':'学习 Web 基础；搭建城市美食探索网站框架与数据库（约 3—4 小时）',
+ '2026-12-06-internet2':'搭建 album-discovery-guide Skill 框架',
+ '2026-12-09-internet1':'实现餐厅核心增删改查',
+ '2026-12-11-internet2':'实现专辑口味画像与推荐流程',
+ '2026-12-12':'城市美食探索网站：筛选、统计、测试与基础文档',
+ '2026-12-13-internet2':'校验专辑推荐并补充测试文档',
+ '2026-12-14':'两份作业形成可提交初版：运行测试、README、AI_USAGE 与 Git 检查',
+ '2026-12-20':'核查两份 Internet 作业提交状态并制作开卷目录'
 };
 function applyInternetProjectPlan(data){
  for(const [id,revision] of Object.entries(internetTaskPlan)){
@@ -106,7 +119,8 @@ function applyInternetProjectPlan(data){
   if(!task||!original||task.pct!==0||task.fixed)continue;
   const untouched=task.title===original.title&&task.detail===original.detail;
   const current=task.title===revision.title&&task.detail===revision.detail;
-  if(untouched||current)Object.assign(task,revision);
+  const previousGenerated=task.title===previousInternetTaskTitles[id];
+  if(untouched||current||previousGenerated)Object.assign(task,revision);
  }
  for(const [id,previous] of Object.entries(previousInternetProjects)){
   const project=data.projects?.[id];
